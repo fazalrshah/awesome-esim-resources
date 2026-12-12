@@ -47,6 +47,7 @@
 >           - ## Device Compatibility
 >          
 >           - - [esimdb.ai Device Check](https://esimdb.ai/esim-compatible-devices/) - Search your phone model for eSIM support
+>           - - [eSIM checker for Chinese-market phones](https://getgiffgaff.com/tools/esim-compatibility/) - Compare regional variants by model and sales market before buying a travel eSIM. Chinese guide with bilingual filters. No IMEI or EID needed.
 >             - - **Quick check:** Dial `*#06#` on your phone. A 32-digit EID confirms eSIM support.
 >               - - Most phones made after 2020 support eSIM. Notable exceptions: some budget Android models.
 >                
