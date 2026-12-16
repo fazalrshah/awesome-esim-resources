@@ -27,6 +27,7 @@
 >           - - [eSIM.net](https://esim.net) - Good regional Europe and Asia plans.
 >             - - [Truphone](https://truphone.com) - Enterprise-grade, supports multiple countries on one plan.
 >               - - [GigSky](https://gigsky.com) - Global plans, good for multi-continent trips.
+>                 - - [priveSIM](https://privesim.com) - Prepaid travel data eSIMs for 177 countries and regional zones. Monero, Bitcoin, Lightning or other cryptocurrencies accepted, no account required.
 >                
 >                 - ## Regional Specialists
 >                
